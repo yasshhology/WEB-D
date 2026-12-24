@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+.registration-form {
+    width: 400px;
+    margin: 50px auto;
+    border: 2px solid #0056b3;
+    background-color: white;
+}
+
+.form-heading {
+    background-color: #0056b3;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 15px;
+}
+
+.form-group {
+    padding: 10px 20px;
+}
+
+.form-group > label, .label-text {
+    display: inline-block;
+    width: 130px;
+    font-weight: bold;
+}
+
+.radio-options {
+    display: inline-block;
+}
+
+input[type="text"], input[type="email"], input[type="tel"], select {
+    width: 210px;
+    padding: 6px;
+}
+
+.button-group {
+    text-align: center;
+    padding: 15px;
+}
+
+input[type="submit"], input[type="reset"] {
+    padding: 8px 18px;
+    background-color: #0056b3;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
